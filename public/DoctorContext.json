@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Alice Smith",
+    "specialization": "Cardiologist",
+    "image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "available": true,
+    "details": "Expert in heart conditions."
+  },
+  {
+    "id": 2,
+    "name": "Dr. John Doe",
+    "specialization": "Dermatologist",
+    "image": "https://randomuser.me/api/portraits/men/45.jpg",
+    "available": false,
+    "details": "Specialist in skin issues."
+  }
+]
